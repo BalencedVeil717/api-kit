@@ -5,7 +5,12 @@ requires-python = ">=3.14"
 dependencies = [
     "aiohttp>=3.14.1",
     "asyncio>=4.0.0",
+    "beautifulsoup4>=4.15.0",
     "bs4>=0.0.2",
+    "chromium>=0.0.0",
+    "icalendar>=7.2.0",
     "lxml>=6.1.1",
     "pandas>=3.0.3",
+    "pandas-stubs>=3.0.3.260530",
+    "playwright>=1.55.0",
 ]
